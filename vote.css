@@ -1,0 +1,5 @@
+function vote(){
+    var name=documnet.getElementByid("name").value;
+    var age=document.getElementById("age").value;
+    var res=document.getElementByI
+}
